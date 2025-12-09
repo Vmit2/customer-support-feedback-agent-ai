@@ -1,0 +1,59 @@
+# CodeRabbit Configuration
+# Visit https://coderabbit.ai for more information
+
+# Language and framework settings
+language: en-US
+reviews:
+  # Enable automatic code reviews on pull requests
+  auto_review: true
+  
+  # Review settings
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  
+  # Code quality checks
+  tools:
+    biome:
+      enabled: true
+    eslint:
+      enabled: true
+    
+  # Path-based settings
+  path_instructions:
+    - path: "**/*.ts"
+      instructions: |
+        - Check for TypeScript best practices
+        - Ensure proper type safety
+        - Look for potential null/undefined issues
+    
+    - path: "**/*.tsx"
+      instructions: |
+        - Review React component structure
+        - Check for proper hooks usage
+        - Ensure accessibility standards
+    
+    - path: "app/api/**"
+      instructions: |
+        - Review API security
+        - Check error handling
+        - Validate input sanitization
+    
+    - path: "lib/**"
+      instructions: |
+        - Review business logic
+        - Check for code reusability
+        - Ensure proper error handling
+
+# Chat settings
+chat:
+  auto_reply: true
+
+# Knowledge base
+knowledge_base:
+  - "This is a customer support feedback agent application"
+  - "Uses Next.js 16, TypeScript, Supabase, and OpenAI"
+  - "Implements AI-powered categorization and sentiment analysis"
+  - "Includes task automation and external integrations"
