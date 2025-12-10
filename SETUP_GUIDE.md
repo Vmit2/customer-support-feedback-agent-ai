@@ -5,7 +5,7 @@ This guide will walk you through setting up the Customer Support Feedback Agent 
 ## Prerequisites
 
 - Node.js 18 or higher
-- pnpm package manager
+- yarn package manager
 - Supabase account
 - OpenAI API key
 
@@ -14,7 +14,7 @@ This guide will walk you through setting up the Customer Support Feedback Agent 
 \`\`\`bash
 git clone https://github.com/Vmit2/customer-support-feedback-agent-ai.git
 cd customer-support-feedback-agent-ai
-pnpm install
+yarn install
 \`\`\`
 
 ## Step 2: Supabase Setup
@@ -69,7 +69,7 @@ NODE_ENV=development
 ## Step 6: Run the Application
 
 \`\`\`bash
-pnpm dev
+yarn dev
 \`\`\`
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
@@ -203,7 +203,7 @@ curl -X POST http://localhost:3000/api/team \\
 
 ### Build Errors
 - Clear \`.next\` folder: \`rm -rf .next\`
-- Reinstall dependencies: \`rm -rf node_modules && pnpm install\`
+- Reinstall dependencies: \`rm -rf node_modules && yarn install\`
 - Check Node.js version: \`node --version\` (should be 18+)
 
 ## Next Steps

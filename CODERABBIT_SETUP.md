@@ -216,8 +216,8 @@ reviews:
 If you prefer not to use CodeRabbit, follow these manual review steps:
 
 1. **Code Quality**
-   - Run ESLint: \`pnpm lint\`
-   - Check TypeScript: \`pnpm type-check\`
+   - Run ESLint: \`yarn lint\`
+   - Check TypeScript: \`yarn type-check\`
 
 2. **Testing**
    - Test all changed functionality

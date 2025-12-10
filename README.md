@@ -67,7 +67,7 @@ An AI-powered customer support feedback management system with automated categor
 
 ### Prerequisites
 
-- Node.js 18+ and pnpm
+- Node.js 18+ and yarn
 - Supabase account and project
 - OpenAI API key
 - Gmail API credentials (optional)
@@ -82,7 +82,7 @@ cd customer-support-feedback-agent-ai
 
 2. Install dependencies:
 \`\`\`bash
-pnpm install
+yarn install
 \`\`\`
 
 3. Set up environment variables:
@@ -99,7 +99,7 @@ cp .env.example .env.local
 
 6. Run the development server:
 \`\`\`bash
-pnpm dev
+yarn dev
 \`\`\`
 
 7. Open [http://localhost:3000](http://localhost:3000) in your browser
