@@ -53,18 +53,18 @@ export default function SprintHealth() {
 
   if (loading) {
     return (
-      <div className="bg-white rounded-lg shadow p-6 animate-pulse">
-        <div className="h-4 bg-gray-200 rounded w-1/3 mb-4"></div>
-        <div className="h-32 bg-gray-200 rounded"></div>
+      <div className="  rounded-lg shadow p-6 animate-pulse">
+        <div className="h-4 bg-gray-800 rounded w-1/3 mb-4"></div>
+        <div className="h-32 bg-gray-800 rounded"></div>
       </div>
     );
   }
 
   if (!metrics) {
     return (
-      <div className="bg-white rounded-lg shadow p-6">
+      <div className="  rounded-lg shadow p-6">
         <h2 className="text-xl font-semibold mb-4">Sprint Health Meter</h2>
-        <div className="text-center py-8 text-gray-500">
+        <div className="text-center py-8 text-white">
           No sprint data available
         </div>
       </div>
@@ -76,7 +76,7 @@ export default function SprintHealth() {
     : 0;
 
   return (
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="  rounded-lg shadow p-6">
       <h2 className="text-xl font-semibold mb-4">Sprint Health Meter</h2>
 
       {/* Health Score */}
@@ -84,7 +84,7 @@ export default function SprintHealth() {
         <div className={`text-6xl font-bold ${getHealthColor(metrics.healthScore)}`}>
           {metrics.healthScore}
         </div>
-        <div className="text-lg font-medium text-gray-600 mt-2">
+        <div className="text-lg font-medium text-white mt-2">
           {getHealthStatus(metrics.healthScore)}
         </div>
       </div>
@@ -100,7 +100,7 @@ export default function SprintHealth() {
               stroke="currentColor"
               strokeWidth="8"
               fill="none"
-              className="text-gray-200"
+              className="text-white"
             />
             <circle
               cx="64"
@@ -124,49 +124,49 @@ export default function SprintHealth() {
       {/* Metrics Grid */}
       <div className="grid grid-cols-2 gap-4 mb-4">
         <div className="bg-blue-50 rounded-lg p-3">
-          <div className="text-sm text-gray-600">Task Completion</div>
+          <div className="text-sm text-white">Task Completion</div>
           <div className="text-2xl font-bold text-blue-600">
             {completionRate.toFixed(0)}%
           </div>
-          <div className="text-xs text-gray-500">
+          <div className="text-xs text-white">
             {metrics.completedTasks} / {metrics.totalTasks}
           </div>
         </div>
 
         <div className="bg-purple-50 rounded-lg p-3">
-          <div className="text-sm text-gray-600">In Progress</div>
+          <div className="text-sm text-white">In Progress</div>
           <div className="text-2xl font-bold text-purple-600">
             {metrics.inProgressTasks}
           </div>
-          <div className="text-xs text-gray-500">Active tasks</div>
+          <div className="text-xs text-white">Active tasks</div>
         </div>
 
         <div className="bg-red-50 rounded-lg p-3">
-          <div className="text-sm text-gray-600">Open Bugs</div>
+          <div className="text-sm text-white">Open Bugs</div>
           <div className="text-2xl font-bold text-red-600">
             {metrics.openBugs}
           </div>
-          <div className="text-xs text-gray-500">
+          <div className="text-xs text-white">
             {metrics.criticalIssues} critical
           </div>
         </div>
 
         <div className="bg-green-50 rounded-lg p-3">
-          <div className="text-sm text-gray-600">PR Velocity</div>
+          <div className="text-sm text-white">PR Velocity</div>
           <div className="text-2xl font-bold text-green-600">
             {metrics.prVelocity}
           </div>
-          <div className="text-xs text-gray-500">PRs/day</div>
+          <div className="text-xs text-white">PRs/day</div>
         </div>
       </div>
 
       {/* Team Utilization */}
       <div className="mt-4">
         <div className="flex items-center justify-between mb-2">
-          <span className="text-sm text-gray-600">Team Utilization</span>
+          <span className="text-sm text-white">Team Utilization</span>
           <span className="text-sm font-semibold">{metrics.teamUtilization}%</span>
         </div>
-        <div className="w-full bg-gray-200 rounded-full h-2.5">
+        <div className="w-full bg-gray-800 rounded-full h-2.5">
           <div
             className={`h-2.5 rounded-full ${
               metrics.teamUtilization >= 90

@@ -56,11 +56,11 @@ export default function WorkloadBalance() {
 
   if (loading) {
     return (
-      <div className="bg-white rounded-lg shadow p-6 animate-pulse">
-        <div className="h-4 bg-gray-200 rounded w-1/3 mb-4"></div>
+      <div className="  rounded-lg shadow p-6 animate-pulse">
+        <div className="h-4 bg-gray-800 rounded w-1/3 mb-4"></div>
         <div className="space-y-3">
           {[...Array(3)].map((_, i) => (
-            <div key={i} className="h-16 bg-gray-200 rounded"></div>
+            <div key={i} className="h-16 bg-gray-800 rounded"></div>
           ))}
         </div>
       </div>
@@ -70,11 +70,11 @@ export default function WorkloadBalance() {
   const activeMembers = teamMembers.filter((m) => m.status === 'active');
 
   return (
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="  rounded-lg shadow p-6">
       <h2 className="text-xl font-semibold mb-4">Team Workload Balance</h2>
 
       {activeMembers.length === 0 ? (
-        <div className="text-center py-8 text-gray-500">
+        <div className="text-center py-8 text-white">
           No active team members found
         </div>
       ) : (
@@ -88,7 +88,7 @@ export default function WorkloadBalance() {
                 <div className="flex items-center justify-between mb-2">
                   <div>
                     <h3 className="font-medium">{member.name}</h3>
-                    <p className="text-sm text-gray-600 capitalize">{member.role}</p>
+                    <p className="text-sm text-white capitalize">{member.role}</p>
                   </div>
                   <div className="text-right">
                     <div className={`text-sm font-semibold ${
@@ -99,21 +99,21 @@ export default function WorkloadBalance() {
                     }`}>
                       {status}
                     </div>
-                    <div className="text-xs text-gray-500">
+                    <div className="text-xs text-white">
                       {member.current_workload_hours}h / {member.capacity_hours}h
                     </div>
                   </div>
                 </div>
 
                 {/* Progress bar */}
-                <div className="w-full bg-gray-200 rounded-full h-2.5">
+                <div className="w-full bg-gray-800 rounded-full h-2.5">
                   <div
                     className={`h-2.5 rounded-full ${getWorkloadColor(percentage)}`}
                     style={{ width: `${Math.min(percentage, 100)}%` }}
                   ></div>
                 </div>
 
-                <div className="mt-2 text-xs text-gray-600">
+                <div className="mt-2 text-xs text-white">
                   {percentage.toFixed(0)}% capacity
                 </div>
               </div>
@@ -129,7 +129,7 @@ export default function WorkloadBalance() {
             <div className="text-2xl font-bold text-red-600">
               {activeMembers.filter((m) => getWorkloadPercentage(m) >= 100).length}
             </div>
-            <div className="text-xs text-gray-600">Overloaded</div>
+            <div className="text-xs text-white">Overloaded</div>
           </div>
           <div>
             <div className="text-2xl font-bold text-orange-600">
@@ -138,7 +138,7 @@ export default function WorkloadBalance() {
                 return p >= 80 && p < 100;
               }).length}
             </div>
-            <div className="text-xs text-gray-600">High Load</div>
+            <div className="text-xs text-white">High Load</div>
           </div>
           <div>
             <div className="text-2xl font-bold text-yellow-600">
@@ -147,13 +147,13 @@ export default function WorkloadBalance() {
                 return p >= 60 && p < 80;
               }).length}
             </div>
-            <div className="text-xs text-gray-600">Moderate</div>
+            <div className="text-xs text-white">Moderate</div>
           </div>
           <div>
             <div className="text-2xl font-bold text-green-600">
               {activeMembers.filter((m) => getWorkloadPercentage(m) < 60).length}
             </div>
-            <div className="text-xs text-gray-600">Available</div>
+            <div className="text-xs text-white">Available</div>
           </div>
         </div>
       </div>

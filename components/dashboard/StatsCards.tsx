@@ -68,9 +68,9 @@ export default function StatsCards() {
     return (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         {[...Array(4)].map((_, i) => (
-          <div key={i} className="bg-white rounded-lg shadow p-6 animate-pulse">
-            <div className="h-4 bg-gray-200 rounded w-1/2 mb-4"></div>
-            <div className="h-8 bg-gray-200 rounded w-1/3"></div>
+          <div key={i} className="  rounded-lg shadow p-6 animate-pulse">
+            <div className="h-4 bg-gray-800 rounded w-1/2 mb-4"></div>
+            <div className="h-8 bg-gray-800 rounded w-1/3"></div>
           </div>
         ))}
       </div>
@@ -82,9 +82,9 @@ export default function StatsCards() {
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
       {/* Total Feedback */}
-      <div className="bg-white rounded-lg shadow p-6">
-        <h3 className="text-sm font-medium text-gray-600">Total Feedback</h3>
-        <p className="text-3xl font-bold text-gray-900 mt-2">{stats.total}</p>
+      <div className="  rounded-lg shadow p-6">
+        <h3 className="text-sm font-medium text-white">Total Feedback</h3>
+        <p className="text-3xl font-bold text-white mt-2">{stats.total}</p>
         {stats.uncategorized > 0 && (
           <p className="text-sm text-orange-600 mt-2">
             {stats.uncategorized} uncategorized
@@ -93,8 +93,8 @@ export default function StatsCards() {
       </div>
 
       {/* By Category */}
-      <div className="bg-white rounded-lg shadow p-6">
-        <h3 className="text-sm font-medium text-gray-600 mb-3">By Category</h3>
+      <div className="  rounded-lg shadow p-6">
+        <h3 className="text-sm font-medium text-white mb-3">By Category</h3>
         <div className="space-y-2">
           {Object.entries(stats.byCategory).map(([category, count]) => (
             <div key={category} className="flex justify-between items-center">
@@ -106,8 +106,8 @@ export default function StatsCards() {
       </div>
 
       {/* By Sentiment */}
-      <div className="bg-white rounded-lg shadow p-6">
-        <h3 className="text-sm font-medium text-gray-600 mb-3">By Sentiment</h3>
+      <div className="  rounded-lg shadow p-6">
+        <h3 className="text-sm font-medium text-white mb-3">By Sentiment</h3>
         <div className="space-y-2">
           <div className="flex justify-between items-center">
             <span className="text-sm text-green-600">😊 Positive</span>
@@ -116,7 +116,7 @@ export default function StatsCards() {
             </span>
           </div>
           <div className="flex justify-between items-center">
-            <span className="text-sm text-gray-600">😐 Neutral</span>
+            <span className="text-sm text-white">😐 Neutral</span>
             <span className="text-sm font-semibold">
               {stats.bySentiment.neutral || 0}
             </span>
@@ -131,8 +131,8 @@ export default function StatsCards() {
       </div>
 
       {/* By Priority */}
-      <div className="bg-white rounded-lg shadow p-6">
-        <h3 className="text-sm font-medium text-gray-600 mb-3">By Priority</h3>
+      <div className="  rounded-lg shadow p-6">
+        <h3 className="text-sm font-medium text-white mb-3">By Priority</h3>
         <div className="space-y-2">
           {['critical', 'high', 'medium', 'low'].map((priority) => (
             <div key={priority} className="flex justify-between items-center">

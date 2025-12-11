@@ -16,7 +16,7 @@ interface Task {
 }
 
 const columns = [
-  { id: 'backlog', title: 'Backlog', color: 'bg-gray-100' },
+  { id: 'backlog', title: 'Backlog', color: 'bg-gray-900' },
   { id: 'todo', title: 'To Do', color: 'bg-blue-100' },
   { id: 'in_progress', title: 'In Progress', color: 'bg-yellow-100' },
   { id: 'review', title: 'Review', color: 'bg-purple-100' },
@@ -79,7 +79,7 @@ export default function KanbanBoard() {
     <div className="p-6">
       <div className="mb-6">
         <h2 className="text-2xl font-bold">Task Kanban Board</h2>
-        <p className="text-gray-600">Drag and drop tasks to update their status</p>
+        <p className="text-white">Drag and drop tasks to update their status</p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
@@ -91,17 +91,17 @@ export default function KanbanBoard() {
               <div className={`${column.color} rounded-t-lg p-3`}>
                 <h3 className="font-semibold text-sm">
                   {column.title}
-                  <span className="ml-2 text-xs text-gray-600">
+                  <span className="ml-2 text-xs text-white">
                     ({columnTasks.length})
                   </span>
                 </h3>
               </div>
 
-              <div className="bg-gray-50 rounded-b-lg p-2 min-h-[400px] space-y-2">
+              <div className="  rounded-b-lg p-2 min-h-[400px] space-y-2">
                 {columnTasks.map((task) => (
                   <div
                     key={task.id}
-                    className="bg-white rounded-lg p-3 shadow-sm border hover:shadow-md transition-shadow cursor-pointer"
+                    className="  rounded-lg p-3 shadow-sm border hover:shadow-md transition-shadow cursor-pointer"
                   >
                     <div className="flex items-start justify-between mb-2">
                       <h4 className="font-medium text-sm line-clamp-2">
@@ -116,23 +116,23 @@ export default function KanbanBoard() {
                       </span>
                     </div>
 
-                    <p className="text-xs text-gray-600 line-clamp-2 mb-2">
+                    <p className="text-xs text-white line-clamp-2 mb-2">
                       {task.description}
                     </p>
 
                     <div className="flex items-center justify-between text-xs">
-                      <span className="px-2 py-0.5 bg-gray-100 rounded">
+                      <span className="px-2 py-0.5 bg-gray-900 rounded">
                         {task.type}
                       </span>
                       {task.estimated_hours && (
-                        <span className="text-gray-500">
+                        <span className="text-white">
                           {task.estimated_hours}h
                         </span>
                       )}
                     </div>
 
                     {task.team_member && (
-                      <div className="mt-2 text-xs text-gray-600">
+                      <div className="mt-2 text-xs text-white">
                         👤 {task.team_member.name}
                       </div>
                     )}
@@ -148,7 +148,7 @@ export default function KanbanBoard() {
                                 ?.id || 'backlog'
                             )
                           }
-                          className="text-xs px-2 py-1 bg-gray-200 hover:bg-gray-300 rounded"
+                          className="text-xs px-2 py-1 bg-gray-800 hover:bg-gray-300 rounded"
                         >
                           ←
                         </button>
@@ -172,7 +172,7 @@ export default function KanbanBoard() {
                 ))}
 
                 {columnTasks.length === 0 && (
-                  <div className="text-center text-gray-400 text-sm py-8">
+                  <div className="text-center text-white text-sm py-8">
                     No tasks
                   </div>
                 )}

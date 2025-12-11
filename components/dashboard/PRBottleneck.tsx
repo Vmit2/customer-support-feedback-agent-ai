@@ -51,18 +51,18 @@ export default function PRBottleneck() {
 
   if (loading) {
     return (
-      <div className="bg-white rounded-lg shadow p-6 animate-pulse">
-        <div className="h-4 bg-gray-200 rounded w-1/3 mb-4"></div>
-        <div className="h-20 bg-gray-200 rounded"></div>
+      <div className="  rounded-lg shadow p-6 animate-pulse">
+        <div className="h-4 bg-gray-800 rounded w-1/3 mb-4"></div>
+        <div className="h-20 bg-gray-800 rounded"></div>
       </div>
     );
   }
 
   return (
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="  rounded-lg shadow p-6">
       <div className="flex items-center justify-between mb-4">
         <h2 className="text-xl font-semibold">PR Bottleneck Alert</h2>
-        <div className="text-sm text-gray-600">
+        <div className="text-sm text-white">
           Threshold: {bottleneckThreshold}h
         </div>
       </div>
@@ -71,17 +71,17 @@ export default function PRBottleneck() {
       <div className="grid grid-cols-3 gap-4 mb-6">
         <div className="bg-blue-50 rounded-lg p-4 text-center">
           <div className="text-3xl font-bold text-blue-600">{openPRs.length}</div>
-          <div className="text-sm text-gray-600">Open PRs</div>
+          <div className="text-sm text-white">Open PRs</div>
         </div>
         <div className="bg-red-50 rounded-lg p-4 text-center">
           <div className="text-3xl font-bold text-red-600">{bottlenecks.length}</div>
-          <div className="text-sm text-gray-600">Bottlenecks</div>
+          <div className="text-sm text-white">Bottlenecks</div>
         </div>
         <div className="bg-green-50 rounded-lg p-4 text-center">
           <div className="text-3xl font-bold text-green-600">
             {openPRs.length - bottlenecks.length}
           </div>
-          <div className="text-sm text-gray-600">On Track</div>
+          <div className="text-sm text-white">On Track</div>
         </div>
       </div>
 
@@ -101,7 +101,7 @@ export default function PRBottleneck() {
                     <div className="font-medium text-sm">
                       PR #{pr.pr_number}: {pr.title}
                     </div>
-                    <div className="text-xs text-gray-600 mt-1">
+                    <div className="text-xs text-white mt-1">
                       Author: {pr.author} • Opened {hoursOpen}h ago
                     </div>
                   </div>
@@ -116,7 +116,7 @@ export default function PRBottleneck() {
       ) : (
         <div className="text-center py-8">
           <div className="text-4xl mb-2">✅</div>
-          <div className="text-sm text-gray-600">
+          <div className="text-sm text-white">
             No PR bottlenecks detected. All PRs are being reviewed in a timely manner.
           </div>
         </div>
@@ -125,7 +125,7 @@ export default function PRBottleneck() {
       {/* Recent PRs */}
       {openPRs.length > 0 && bottlenecks.length < openPRs.length && (
         <div className="mt-6 pt-4 border-t">
-          <h3 className="font-medium text-gray-700 mb-3">Recent Open PRs</h3>
+          <h3 className="font-medium text-white mb-3">Recent Open PRs</h3>
           <div className="space-y-2">
             {openPRs
               .filter((pr) => !bottlenecks.includes(pr))
@@ -135,13 +135,13 @@ export default function PRBottleneck() {
                 return (
                   <div
                     key={pr.id}
-                    className="flex items-center justify-between text-sm p-2 hover:bg-gray-50 rounded"
+                    className="flex items-center justify-between text-sm p-2 hover:  rounded"
                   >
                     <div className="flex-1 truncate">
                       <span className="font-medium">PR #{pr.pr_number}:</span>{' '}
                       {pr.title}
                     </div>
-                    <div className="text-xs text-gray-500 ml-4">{hoursOpen}h</div>
+                    <div className="text-xs text-white ml-4">{hoursOpen}h</div>
                   </div>
                 );
               })}

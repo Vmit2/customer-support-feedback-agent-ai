@@ -56,7 +56,7 @@ export default function UploadCSV({ onSuccess }: UploadCSVProps) {
   };
 
   return (
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="  rounded-lg shadow p-6">
       <h2 className="text-xl font-semibold mb-6">Upload CSV File</h2>
 
       <div className="mb-6">
@@ -70,9 +70,9 @@ export default function UploadCSV({ onSuccess }: UploadCSVProps) {
           </ul>
         </div>
 
-        <div className="bg-gray-50 border border-gray-200 rounded-lg p-4">
-          <h3 className="font-medium text-gray-900 mb-2">Example CSV:</h3>
-          <pre className="text-xs text-gray-700 overflow-x-auto">
+        <div className="  border border-gray-200 rounded-lg p-4">
+          <h3 className="font-medium text-white mb-2">Example CSV:</h3>
+          <pre className="text-xs text-white overflow-x-auto">
 {`content,subject,sender_name,sender_email
 "The app crashes when I click submit","Bug Report","John Doe","john@example.com"
 "Would love to see dark mode","Feature Request","Jane Smith","jane@example.com"`}
@@ -94,7 +94,7 @@ export default function UploadCSV({ onSuccess }: UploadCSVProps) {
 
       <div className="space-y-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-2">
+          <label className="block text-sm font-medium text-white mb-2">
             Select CSV File
           </label>
           <input
@@ -104,7 +104,7 @@ export default function UploadCSV({ onSuccess }: UploadCSVProps) {
             className="w-full px-3 py-2 border rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
           />
           {file && (
-            <p className="text-sm text-gray-600 mt-2">
+            <p className="text-sm text-white mt-2">
               Selected: {file.name} ({(file.size / 1024).toFixed(2)} KB)
             </p>
           )}

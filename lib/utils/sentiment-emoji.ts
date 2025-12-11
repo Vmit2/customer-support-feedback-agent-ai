@@ -18,9 +18,9 @@ export function getSentimentColor(sentiment: string | null): string {
     case 'negative':
       return 'text-red-600 bg-red-50';
     case 'neutral':
-      return 'text-gray-600 bg-gray-50';
+      return 'text-white  ';
     default:
-      return 'text-gray-400 bg-gray-50';
+      return 'text-white  ';
   }
 }
 
@@ -37,7 +37,7 @@ export function getCategoryColor(category: string | null): string {
     case 'question':
       return 'text-purple-700 bg-purple-100';
     default:
-      return 'text-gray-700 bg-gray-100';
+      return 'text-white bg-gray-900';
   }
 }
 
@@ -52,7 +52,7 @@ export function getPriorityColor(priority: string | null): string {
     case 'low':
       return 'text-green-900 bg-green-200 border-green-400';
     default:
-      return 'text-gray-900 bg-gray-200 border-gray-400';
+      return 'text-white bg-gray-800 border-gray-400';
   }
 }
 
@@ -69,8 +69,8 @@ export function getStatusColor(status: string): string {
     case 'resolved':
       return 'text-green-700 bg-green-100';
     case 'archived':
-      return 'text-gray-700 bg-gray-100';
+      return 'text-white bg-gray-900';
     default:
-      return 'text-gray-700 bg-gray-100';
+      return 'text-white bg-gray-900';
   }
 }
