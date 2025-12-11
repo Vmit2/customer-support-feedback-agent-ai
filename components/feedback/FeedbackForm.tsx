@@ -50,7 +50,7 @@ export default function FeedbackForm({ onSuccess }: FeedbackFormProps) {
   };
 
   return (
-    <div className="bg-white rounded-lg shadow p-6">
+    <div className="  rounded-lg shadow p-6">
       <h2 className="text-xl font-semibold mb-6">Submit Feedback Manually</h2>
 
       {error && (
@@ -61,7 +61,7 @@ export default function FeedbackForm({ onSuccess }: FeedbackFormProps) {
 
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-2">
+          <label className="block text-sm font-medium text-white mb-2">
             Subject (Optional)
           </label>
           <input
@@ -74,7 +74,7 @@ export default function FeedbackForm({ onSuccess }: FeedbackFormProps) {
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-2">
+          <label className="block text-sm font-medium text-white mb-2">
             Feedback Content *
           </label>
           <textarea
@@ -89,7 +89,7 @@ export default function FeedbackForm({ onSuccess }: FeedbackFormProps) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block text-sm font-medium text-white mb-2">
               Sender Name (Optional)
             </label>
             <input
@@ -104,7 +104,7 @@ export default function FeedbackForm({ onSuccess }: FeedbackFormProps) {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
+            <label className="block text-sm font-medium text-white mb-2">
               Sender Email (Optional)
             </label>
             <input
